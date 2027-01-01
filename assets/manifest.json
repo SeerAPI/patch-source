@@ -1,0 +1,433 @@
+{
+  "schema": "seerapi-asset-patch/v1",
+  "patches": [
+    {
+      "op": "swap",
+      "paths": [
+        "pet/92/body.png",
+        "pet/93/body.png"
+      ],
+      "expect": {
+        "pet/92/body.png": {
+          "size": [
+            260,
+            468
+          ],
+          "box16": "eNpjYIAALjZGnpt7I16L8jFLMeABHGyMnImhCpn8XExC6HLqUmz6zEwMzPj099RYTz+9K+c6BysjF7qcl4VAqJ4ylykuvYaKHNYgdzIxMjBhky/L0K7fuzrjpLwYq5qeIqe5hjSbIcg/fJxMglMbbJbMb9HciMtsfm5m4TsXmh//+/3+/7+/9/7////o/78/l/7//Lju/6fnq3/9+bbkv448B0639ZTrzn5w7eB/3ODm//oU2Yk6SlxGPJxM/Oj65zdrPShM8gGqOw3Em4H4CRD/+39q57z/oe5G/5vSrf6/u5r6f+M8371A5YwwfXY63F4bJ+sffXw87HdbosT/318igPrigDjt/7aF1f/tzVT+x7kJ/l9YqfT/zYXc/446XP4achz6wrzM4jAzGIHh6WYp5Ld7vs3Zr8+L/397Hvr/yyP///Pr1f9vnar3/8Ye1//fX0/4/+3V5v9fHk/9f+dozGt3c4EgLnZGXmQ/AOOFOS/WuPLHp0t///7cC3TDFXA4/v19/f/bS8X/nx4N/10UJd3kZSkQYq7G6agkxqqFLSzDXKUS3l1L/Pfpfu3/z4/6/7867f3/w83K/2VRsh2ywiwqDESAtky7Gf9+v/j/+9sloJuL/z+5WPwhzkMkl52FkYMY/QJcTMK39k5++///uf9ntgTfkRZiUWQgEaT6Kpd+eLL6p6oUmw4DGQAYvjwp/hJFDGQDRkZCKgAKKAuu",
+          "pixel_sha256": "93b07d70b40c678642d915f05fe34ab64262a880eda6cce93c249cb467121795"
+        },
+        "pet/93/body.png": {
+          "size": [
+            292,
+            408
+          ],
+          "box16": "eNqFk30sFHAYxx1HHNVaG8myvGzaetEkF8pKziilWq/LuutF53R5SeHkJeoIvSnVqp1LSl46hbJR6ZzDLi8X7gWXTlFeokvZ7Qz7dmy1m13zbL8/nu+ez57v8/v9HgODuWOesckCfy/vo0mhxwvvpSe3mhCNF+qrC/T1Y7q7rAvS1RxsbDcIOM8GxZwLEDxPVFqQzJfqY7eSPalK4StYLlq8Zjo3MjQytbFcsjo35kpvc3Yi1Ips7PPbljqt6+N57NufWvNvoSgnXVr0gPtuRNo1IX1Th/qbPAzV5mJcIsZE/3coRM2/IuihGYYEAlGX37yWTK29UTj1Xcif0jRKoWmWY6BahI7CKowKxZjRtGfo9Xs8uJRZo/VhpsvbWFmv6uA3aNSi9pm6yd4BaKTdUJbx8blUgMEqEeTFfJwIOHiTMKv3dDjZOR4R5hT96zNSK0YSPRIr7Oyx1Xk9mjgVCN4ddP9/b2RhSlrlv2nzFP/GU8jyKpFJZ8GXQoG7kxOOUAKQTI+uNSQYmuhjVyx3pBzffegiLXBffeX1PEgKqlCRxkVI4CGE76Uilsps0frzXbtyNcXDjbyd7OK609OVvGuZpbXLNL+AZGHPy6Dze8rj0MJhQ5AVieKkLBQmZKIum4Wu8gTIefGQFD2G4mkUengxqLmT1uPvsYX110NYsF+UqjMUfQ3hUL6lQ/KkCmJOCWQF8VAPnsfkaBbkL05irC8SP5pCscPXbZfuDJ7klV5jX1KgGU5B79s4yB5dRSuXgbYnuRjtYAJjXPzuPQ3NIBtdL88MEIlGxrq8Nid2VbO+jX2NgIKXhu7iY1C1M6AovgNlQTA0Q2yoh85C1cjAhfA9qfrukX7YhzlSH4L6K6egamVgfJiNvjIaZPlXMVJDxWg3Ax9Koj8unE/Suz/af0G4FnvgtvQhHT87w6Duj4NKxoSMG4buu/shyjsmt7O1cphrX703OvvkXKbli0rPSdpKwpWl12hvQmg7Ikhm88xn1/4B7GSieQ==",
+          "pixel_sha256": "c19b83a71d120fddf7c78442d6de4aa0785c3de4adebf0eb6eaffd56fd669d21"
+        }
+      },
+      "reason": "上游 Unity 立绘互换：92（蝠迪）与 93（希拉）"
+    },
+    {
+      "op": "swap",
+      "paths": [
+        "pet/319/body.png",
+        "pet/320/body.png"
+      ],
+      "expect": {
+        "pet/319/body.png": {
+          "size": [
+            176,
+            360
+          ],
+          "box16": "eNqNkn1QywEcxmuRlw7LS+m8nLjd5SUc1+46TqXmpWOtTUViV4dkW7Xht3Y0tVKNbcVOK3pB73mrMctJS2k2L0WKJdSV9xznjiNtv8f6w51zHZ7/P9/nue/zODiMrPFjnGcw/ZZIClLDbpsqEr/6LvSUMrynJ2TsYejZfj5VFApl7Ejc5Iku3qKooMr2mkNDX9qSYLUI0WdSoEbki86KWJSqxXCbTA34k5viSl0eGsY5nSUnbNpcIb51ZcP6RABbrxoNhXw058TiiJTAyfxTGO3kRP3FOVEo42IShBc63rzHiy/fsd/8AgsiebifFwFrtxTk60p8eJSHliI+JAl7yMs6PWhzZnN/8cEhIXm1/Z/IgcEhlPV+REixjvQNZJKWYqbdP95+I9meIQfkh3r0tlZDJZfhpEbzfpyz88xhXiRXdsfdaMc+03MEKkpJelAodNJVuHWGg2v5LPQ18PDGKMWdK0dxNVeEdB4HJZXnIeLH3R3OvpPjf4fDjQIzjI2M2EC0nWBgN2MuAjwpWOs1HuuWuEMpjkaLgoWemkQUESykH85Eh6UbASt8UzfSaVpDLg9XkhnoKNuKJiUT672nIufgPhgbGhDjT0OTKhyfTAS+twtRLV4DQhCHxsZmEAnx5rPiDYMlh2LQei4Nd09Eo15CR2HsMiQz5yFfEIB+PR8/LCmw9Rfg+TUe6iQMSPfy0HLbjJ3c7drjSez2gZtCGFQRkEcuxSXCD2ZNFAaaxRh8bP9dTzbIV2XoM6uhy0pErSoN6WlpeNjxBJ4zPDbNcqeu7GxUfbY+y0DK5mXoqRfA+k4LcqDOzpXjR18JWqpSoVOIce+iAimyFFyo0SJbnvnK0dFx1HAHrhNcvLIPbmvN2rEKhqJw2N5dwtsHGhirZdAq9uNhmQydeiWOq7MgjI9HVWXV0HzavMjf9zfcRTB9UXkxwUVToRgPavPw0liOj23H0HVVgGoZG8nbg8BhsYz2rdJH2n7IikXHisSboFPFoICw96/cBf2ROJyXcGxb/BYb3FwnrXH4i1Yvn69+Wkeg63omColwGEoI8COCTZ4ebkyH/xBtlnuoJpVrORC90cz291FOo070+RfzEzAy5fk=",
+          "pixel_sha256": "68c21b5ac7efcef1d3868ff355ff17d4a809f9280575f9bf27607401ccb3dee9"
+        },
+        "pet/320/body.png": {
+          "size": [
+            176,
+            188
+          ],
+          "box16": "eNqNU2tMkwcUbZV2WCdpFywgG1pY9qOWsI6HWESMoATUZQMd6kIRVyIPtQgWNcirDEulE1apgIW2EOUtAv3adSoOGS/FUHkWp/MFQUVhcyGyKX5HaDITTVx2/tw/95zce+65FMrbYDPpX2THejS2nV4/0atb8+JYJL3tQ9uFHguolA8o/w1qIJ+Zes8kfPliOAf/DEkxdXEzepUsFKTumK3QFD+PFwkbndms4HeJDFu60/4EUZWhRQN1VSo5VLMO09eSYZaxUbePgWxxGCy37uD2vVGY+/oRI/zGRFtIXTrPnav22uoz95+9nMXAn8+xvf4KgiJDMUEI8MQYhGH1J1ClfwW96RJ+ae9CZ08vbt19gOT46D4qlULbsXPbqZ7Jaczza+7/gcSOm3AJiSRHdK4Yb/BDu8weaeEMFOznobRQatVp7ehGj7kPvM8436kJ40Tp7ac4e3eKTO9/CG9ZGbz8A8jxBh6etW7BWK0bhooYqJXQoT9ig+OZSag9r7fuczQlsTtfW/Ywsf0mUs1j2Hj6PJxCYqCIdcb01Tj81RZu1RhSs1F+gInKvQuQKRJYZ+gxD0BdpBwvETs+Cdge9orztQjc9aFkhtARY0QwmScJhHjXWljqNsBSYgcizwtdCgbKCrNR32yw7pCbk3Vnta/P7KEoLgbPCshHP3+JyQtB2CMMxNb476GqNM5p+KM5nYlfle5QZB9Ao8GEny61Yvi33xETFUGEbo2eijtagHNSbzw644nR+nVwE2xDVmEVZNomiCM4IHI4MGXZo7xci67rZit3cHgEKxyZUW7uXtWCiBTkyqLJhmRbDOh8senwCbj4fotNKQpSl7gYfRUCqJOWQf5DPoo15SirqERCrGhk/n5LGHS+RFWCU2mrYZjztzPPGfLcKOw7loITyVwUi11wWcnHj4c2oK6hEeZBCwiiedKeZcf7N7eFEr+Ji/LlqD5IhyFjMYg0OoyZdqiVemKmNwn6LDZGaz7FSYUUOm3pzEd2i1a9CT2VYnNBFTL9WL8KRXEsjFbzMdUSMudjMFqOc8nL+SvRlPkxag4ycDgpYdzfx6Pg3fxzHGy3bPyclreW76q5ofGbnf+dmRsSWFQcXFdycCWHBp4zLYPyP7DCYVGAPGGlySjn/l0lYb0SCmj9rkttdr+v/zUVff38",
+          "pixel_sha256": "563a776e0a86a793fabd27a1487090b8b0b81d9fb915757c7a982cf5ed1e7d80"
+        }
+      },
+      "reason": "上游 Unity 立绘互换：319（轻羽蜂）与 320（迅捷蛹）"
+    },
+    {
+      "op": "swap",
+      "paths": [
+        "pet/456/body.png",
+        "pet/458/body.png"
+      ],
+      "expect": {
+        "pet/456/body.png": {
+          "size": [
+            312,
+            372
+          ],
+          "box16": "eNqNk3lI02EYxzeXc6HFNo/IowWFBfpP/dEhhGUWnRREVHSYRGjiosNalIo68SjNa1qac+Ysj7Zl6qb5m9fW4ZzadF5zuZj3rLQ0i4z8tg0WBVE98PC+fzyf5/i+z0si/W4UyiLHZcvd1lrudAaTxU2IF77Stn1JTE1SLqUzWKR/GJVGc9Xqm+ZiEqKlA4a+uU+f32PuyxSMo3pEJnBVJBKZ8jfe0cnJ7YVaOTf90WTlbD5o7EMlIYLP+o2nbLFkO4rTr6y7h6dvfbPcWCuXgmisxZhpCNMzJlh60Pa3o+JpKXr0TfOiKr6usk4wkph6XWZjV3t7b+7s7phOzbmNIHY4EtPNZ2gIONGRUL5shrrzOQpKeNAPN8IwpkBt00MD05lp1YPh7OIjqZbMJGckIZmXBd0bNYZGZdDq2nAw7BJ8/LeDaJZBLBUi78Et8Ap4vQ40Gt2qMZPheTzoRMpDkRA9A13o0DXANNuEsQ9FaOuuw+WkW1i1bS9KxMWoIspRVilASbVknkpb7Grha+Tlrzu0L9Gr12DUZIRqUIiBqeIFw9R9tHRVQdPTjhAOBxk5aVbe4tVyMfwCdp218Gt91mx91tr81cpPGKHQlkEzXrKgHskw11difHIYcqUUR4OO4tGTUihUhHn2Cly8EfXYpl1VbeWIoqXePHsKFC2N6OztQLdOg7HJIWvOmgYJBKW5uBrNxgUOGxE3IuC31T/Hxqfz0uruCfMQJShHeHIhgjkxiODGIi4lHkVlfAhFecguTEWfgcD4lAbTnwdBKEQ6OoPuYdWfyfQKOhcmixPdRrW6H49e9IIrzsT57CIk5OaDb363u8I0jLxrxejbNgxPqmCceI5sfkqDrQd7qoNTZNaDfomyD0TnMNKl5WBnynBfVGDlM/ITISHEIFSN365EXbuzJSDg2CJ76s/9o1AXe7H2Bc97Hwr5uocdgxOxeQgM5aK4ogwCUTFu5ufOHj55LN3di7XuT3tPJts52FHsXRzorhuYvpv4K3afXPDceeT7ygNnwNp/Gp6BR96Yw+xI/2NkMtX8N5ZSlzA2u23YQZjzOlOXMP3/xP8A29DosQ==",
+          "pixel_sha256": "db548e72e37030b15722a678657e0fc2755a20e3068e3f4508848da4f7eed6e1"
+        },
+        "pet/458/body.png": {
+          "size": [
+            136,
+            152
+          ],
+          "box16": "eNp9k2tI01EYh81bhiWz8kNRn0y6G4FZCWWaUVgmRmqKM2/R1DlNS5e3sOZmaLUcmprO6zSdNqduutx0OGPN22p5mTNdOtOMSpKCvtSv7Q+KhHXg9+Ec3uech3PeY2a29li3ztz6pOfpsHsspkTUIV5U9b9aEknEhrjE+PINtrY7zP4z7Ow3u4RFR409ePIIZbxSsNhMVNZXYOHzLCb0o3j4JM9gbbPBYS3W0Wm3V3V97Q/d1CiGx4fQ/1oBzWgfnrfxwWviQdbbhtbOBgRHUkr+Vr4UEMia0Gt/zy1MY/6TgciEfgSKPikm348iPo0GkVRI8NWCpp/mFpakZdg/KDhv+sO7FW45OiOvGeuHXNmB7l4ZkjJp6OhqRZdSht3OR4JN7K49+y6afP9mTZmc1mJEp4ZySA6JvBntslZQ6TEoripE2PXYR8aLXs8XNL5f7bw6eoOO4Ik9BrsJd3GXAKnZKfDwPiNwPXY8aHZev1I/tzBDZHk+9u7NCq9S9xB8o4iHJnGt0f8gMyEpsWh8ahimaMYGjGcoMPRWCY12ANpVrHpEBaGkATQ6BTG3QsEuzsNZH7+MLMbdZ/xWPmKSafCJpML98lWc8PVHWHQ4OKWP8bJfhj61wujchExWGm4zKEhlRuN+fg7cPM/d8Pb1LcpmZyORH4ACYR8EqhnQS4shUraATA9ASDQZNY1cwjsxnYaMnFhEUMngi4XYRNp6aKM9yYvdzEDBi3S0qPQYnPoKjqQE338ugSm4CY+0/TgT5IWiSg4KyzmgJsehor4UKffu95jejpzAEAcm3/5WIJRCNDiLGvkksniFYPX4gdEZCvXHRqSUxMDLPwTcuqeER1Vz86LDtp2HTbzrqXPXPP0pdUm5Vdq2AQPkIwsQvJpGXkMbGLVloLK5SOX2IJ7TjgvhCUjNr0NsNveLuYWV/ermtbC0snO/cIV+K7dSU9b+5ledYgpcqQ5F7cOIy234TqZzZpKLO+FDuTuxy/lo1CbSFsd/fkBjT1nZ2DrZ2NrttbC03m5cMba6Fel8YASTeuexNC6LIz/g4hZiKv0Dy9o/QA==",
+          "pixel_sha256": "d25da24ca4f10bc209ed59ff2565b7ec220f4da2b5417223f0de158c8f9824d3"
+        }
+      },
+      "reason": "上游 Unity 立绘互换：456（阿贡）与 458（奥利贡）"
+    },
+    {
+      "op": "swap",
+      "paths": [
+        "pet/682/body.png",
+        "pet/683/body.png"
+      ],
+      "expect": {
+        "pet/682/body.png": {
+          "size": [
+            336,
+            504
+          ],
+          "box16": "eNpjYMANWLlZJdWjNRYaVRh/ktAXbRNVFUhm42KVZyACsHCxyJiXGNwXVOYPY2Ri4mFiZmJnZGLkEJTjDZTXF83DpodHmEPR3Fs2T95OcKJGgspzi0zVD9wC7Eohsa6lLt6WqeFxXpV2Hob5yflGi9D16npLFy08HfF77cWw//mrLf5nbLT8b5LD918nmueRiql4jnOgVp2OsXKEvbtxcd8U53VA93DC9Iqp8jr0rPf5X7Hd5X/hbof/ebvs/8fPMfxvkyv63zxb8L9JqsAbpwCNPNdgrbzIJP1KHz+VaEZGRiaYfscMpT39i/L+t612/p843eB/QK/q/+g2jf/TNwX9j2jQ+G+SzfdfXJZHH6iUEd3dOpby3kktpm+yWtv+f/656P+bz9P/n7689H9sfvr/nSdi/tsUifw3zRT/rx+recvIV3E6uv6UCVbnjcOl/09bkHn53tOe/7eftP1vnTPjf+GE7P9tG13+a0fw/7dOl/nGxc+mii3Mwzo1/sjY8f4T0xHNdK60+p/U7/q/bm34/6IZHv9D2tX+K3nw/zcKEz0PDysZHl1k/eaxontE9TnneEboVPjV6fzXi1b971Bk9D+41uS/e7X0f0UPvv9BzQr/rQOVewITjRsqZlqfcQhSKEc2Q15FyLhkgv1Fh0Ll/5Yl+v8NUlX+lyw0+x/WI/ffKlXif1yd/pGi+YZ/fJPUu0Dq2TiY+R381UvNnFSjQXxlXSEPJiZGVg1fxVWS/tK/ZZ2FTiqY8lSqGQh7GjlIxoDUAOOLA9nO6EyLhtQG+03IYhJWEsuZ2ZmlWYXZfLHFlbAYj7y6sUhoeqPl/pUnE//L6/EkoKR5DhY5XPlBRExI/va7bT83HZxyPjrFvSC6wGiusjFvLgORwD/UJfnZjyP/5JWk9RjIABycHIJeAQ6x0nIS2sjiAJQa6fw=",
+          "pixel_sha256": "d2a129480aa0e7365c0d2b9d9da7d3acade91e0971f90126a5c02e6f47363c74"
+        },
+        "pet/683/body.png": {
+          "size": [
+            216,
+            280
+          ],
+          "box16": "eNpjYCAOBIWapp863/No266WC/yC7DIMxANGLjEe2ynr4v+fvV3//8OPSf97pjvvJUYjlxi3iWqU2nnzIu3fHpV6P2du8fz/7GPu/12nAr8CpZlx6WPnYVEVkOeMVo9X/+7boP1fSpnHxclTOm3DQY+3TX2mO9S0BRyx6ROS5NbJ77c+Mu9UwP/4RUb/vFpV/rs3KvzXjxZ8K6TMkYrPrYLS3EaLT2R8Xncp/P/Cs0H/83bZg3HuDrv/ljlC/80zBf8LyLHHoOvTdJHrM/RX7Ijut3pz6HHrf5B+EK7Z7wI3w6dV/L9no/B/gyjhFywcLPLI+nVj1W64dZr+L1ns9L9sg+3/qSd8wfaDaJDerM1W/5uW2v7PnqP33zpf6L9ZuuYTITWBOGagOUyszOLCcjyOvq2G73uX5/+fsijv/9IDcf87Nrr/r1pl+z9rpsn/8pl2/2dvD/ufMUf3v12x0H+HEs3/ju0m/6Nn2/5Xs5dqBbnBOEJmXmBBzF8jr6D/P/7t+//974r/py/P/L9i3Yb/Vv5+/zceS/gfOVH+v0Op0P+wNp3/rsU6T5VMRHNhfpA3E8zO73S/e+7Gkh9vPh4G6l/9f+3urv/hRbn/M3oy/h+6EvffvVr6v1mG0H/XOIVFQC1M6OHIxs7Kn1jgtLigx+Z/+USH/33LPf5PXefzv3+N4/+8icb/DSNErms7CNezsDJxY4s//yK9U3YFOv/ju/X/2+dI/W9YFvl/+ZnE/xP2uPwvmWv537tU9rVjoHIlNr1MLEzCzpUGnzXiFH4bBIrvDe0x/6mfo/1fIVT6f/NK51+iijzRkqo87oyMjGy40o+Ck/Q6EXkeJ2CcSDjVm/7Vj1G8pWYnOkHFir+JmLzCzskqBaKZ2Vlk9IMUNrGyMfMQow8AHuAiAw==",
+          "pixel_sha256": "2bba6d5b2b531e6e4edeaff640bd6bcffcb0201c7e8b03fb2a9151cfe978e698"
+        }
+      },
+      "reason": "上游 Unity 立绘互换：682（苹果多多）与 683（果然苹果多）"
+    },
+    {
+      "op": "swap",
+      "paths": [
+        "pet/716/body.png",
+        "pet/717/body.png"
+      ],
+      "expect": {
+        "pet/716/body.png": {
+          "size": [
+            288,
+            436
+          ],
+          "box16": "eNqV0n0sFHAYB3CVLm+1XiyVXSSVymvCpcR5uSvHSbe7Xry0I006KSU2ykvdkWVTDXdxjosTRTpxqabylpcbrVZnInpRdiy9iJF8O7bbWvFHz/b883v22W/7Po+Gxqw1h8zyzfIvLRjR32DhpfGfdfqIT2LrrQDsKyyGPedsg/p92fKVphYkt8OzOe3F+ta27p6Fwx/ujPfdcwadXwCPi/m/CFp6hiwW5UJuGnuMGpI1PJvnR1m1XLpyDmPdEZCLtoGWKYHzqavgccM+jYgWgxvqBRtK6veZrK7WvKXvCx3BPsZG+nk/0MKT4KSylNBLeJ9nirYLBiDTeSB5R8tn8gv1CIZ+nCAkZoqRIq3HGYkMHtE34Hq8FAy/eLjv5cI7VDC+0c7+4IyBz5mrFZEgGLr2vAkJzU/AqZCBEiWBe2QFnENUOdKzYLzZNZZkZ0veZLbe5m+/e09wAY0RjyBBGc49fYwDsSK47orAobgqcOJLsY2eAemdWkwMv8XAu44Ro1UrNqstYb6mVnpO2ZBfQhEE9xsgrJIjJKUcgbHlSBc3IjHrIaRFUnx+3YyuJ1Lw07Lhw6DGqD3Nw4klLb4JheIF+nta8bWvHUMfOlH1qA0ld+tRLRaiQ1aCnsZqDPa044eyE2111Uq1NyYaWtWr5gO9jejvrsPPbwoMK59Bca8YH1/UoaPmNp6Xi9HXXoPBzmYoO5qQl5EsX2poyTSxZeY7MC9PPJCVTvtPXbXTfmzoJcpE+UhKloDLE+NkTC7ikq6jrKQCg10tEKZxK8murDc7mJdxKDx6NI/HVk79PdXjX14hhZcGJ7ZIlb0ELkfEqs7DzmAh7H358NwX90pXV3sJ0dwrxcX/rHwFcW2AiaXPQz5fCEVbNT52N2BXaA4cGAIwfMNwOCAAJKYA3kdz4LI/FUQzUuyfuyNoL7ExJ8dNrrUP+rrKjFq5ztpTZmztU7R60x4B1Y0y6nkwAVtpmaCHZcLC7cSkwRpbzt/71yToEKdu6J+71DdyNNse2bSFmtjrfiAwe4HOIhP17DfXI6l7",
+          "pixel_sha256": "46b2ba7e74fc76149d4b7ffa66f6b3a847cb1bec07ee7a27afcec37f4e5e722b"
+        },
+        "pet/717/body.png": {
+          "size": [
+            188,
+            232
+          ],
+          "box16": "eNqN0WlQDGAYB/AOu9tKxxRyZUfNKtfo2ulQbXbtJLWLjXSo2C32KEkkRyndpSjK6lpSObOiROiY0lY0rEEMQxPriMkxPjjW/m1rYn0xnpn3yzvzm+f/PI+e3t9lNsFouiCcVSIuyh4WNJ5RsdLSb1lS7Zbo/UcRiSTT/r7WIdWHLvVwHRWiU8fArqwHM6viC3G8KfVfVt/A0HgVh5GleteIr0+EUDVRsXt/DBip5WpvYT5WCPbcjY7ffm+lKK1jpr1ToK4lEQ3MXbm8x7E7NuPbUC6+3Ofiq3QClosT4cbLQvTOPPQWz0dP+lTs4nFADy37YWxOoY95wap5Ked3U0ELEeLUPj/0HXbD5tgQuEXlwIOfD2neWsgzrdGVOg2FQm+4+JfCatbi5DG/xtc27tA2GpaJUyA5143iywpk1HeClVQDuqgGfNFeNCfPQVWcAxicNLhySmAxxYb1Z3h9AnP9zhc3XypxUNGH1N4OxF9vQcTJBvilNIK+4QxobAkWBUoQlFDymWLvHKE7P9ls6kJGcIY66ECt1m5pvYqIvBrYOYjgs+4YWAlNYIhl2tzMcInaYgqFoespLivTVvMPgptRh9j669h48RJ8ReVgsXPAFlZrPTPuAhx9C+Gy7BAW+KQ+J5BMKL/uZkBaKsxVRB44i4tXu/B0UImWngGEpZ8AM6YanK2nsSbuBDzCquHAylW7BJRqc9g68a+MepPJ1u4N3f3ou3MXw0O38X5IjneDcjyQtyO7SIZexSAS82RgBRbB0z8TXrxKuGr24KzJYTPXcxeNn/BaWleLEaXGP7sB1YeH+P5+APevnca9zha0NV/BtVopGioqsUJcBnp0FTxCy7UZZsymiex8w45XVldh5HkP3g5249vIA60faK/Hm0e92qeQHUUIv0DTuwzeURUaXwb3wMMwtbRyJJlY2noFRLbd7JDh06t+fFT2q0czjPrXAz2/fXB0MTzDj8A5oEC9iFsKn+D4zrH9GxlPdLV34w+zQ3dAuClZtUkQURDDC8reumFLW1K8FPxICbhhpXCkF2KBV+LDydZO6wgk8kTdGxKIxlamljZsQwJ5+tif4TjyJIodO8eZkSRfLipWznf320MiG1noup/ZqdFG",
+          "pixel_sha256": "c08efdb76a04855077b433f941c8282cc8a05af940e63ed0c3fc317f065c19e9"
+        }
+      },
+      "reason": "上游 Unity 立绘互换：716（康康）与 717（康克特）"
+    },
+    {
+      "op": "swap",
+      "paths": [
+        "pet/823/body.png",
+        "pet/824/body.png"
+      ],
+      "expect": {
+        "pet/823/body.png": {
+          "size": [
+            372,
+            300
+          ],
+          "box16": "eNqNkwlIE2AYhjU0yJRWQRkRlDWRsgiXFWW5yA7TtDKPLCmhU6EQwhQtO7xKK1M6XLbldE0355zW5jHNY7Y2N92hy5lbm1rOC00MCsu3bSCIlPXBB///wfPz8v7vZ2Pz53IlupH2ePuEzpzZ2tjOs/nPYhQU1+3yIgdO348eOX5uv8+hiH9xK5xXrI4Mjbw3ODCG9W7uXhtd3I+EBITFGz6Zfrquc9syF2trrtdsvuEdX4z+LyNIuZjcS72eh89GE2RSzYS9nb3jpZMXHpLcPfxnswQnwqrT4WcSJLUt0Gt70KHUgZNVDHljG0aGx8Evqp16Eps9UZ7DQQW1fPLY0ZDoaXbdWleP0mfcSUY6HVKREnqdCZLqFggLqjA89BVGwyBeJueDmkgB534RakvrwWKWq81yrX7GXIl9wHtaBnYOG73GAcgaFRBxGlBBKUePcQjiBiWeJ+T+yrv+DGeDIvM4LEGn0TAAT9L2g8uXOa/5qO35UUThDJbkcqFu6YRBrYdWokE1oxrtKh36eodQdJ8JXnYJBLSKb9RcpqLzQx9SkjPpNxJvP/6kN2HfXt9wWjptQtGggF7ZDVV9G5rfiDFgGsW7ujbk33xh1S4wa2oVd6BN1gWLjmImV6zt/IyggOBrQnolFEKZtUW8JihbdXjf3I6CtEI8jcsZiwq5UMBn1kx+7OqDpFmDjNQcfhlb2F+YX6qmPaDI65lCtFZJrV35kg/OIxYYGQy8iM/F1ZMx1RavNm8iHWhXG9FtfiP0eEQs+5VAt5fsGynk1oxXUnhWVlzWBG4WC6y7dGjkGtCTqNiwZoOfhV9MWLJSpTRA192PrZ47fLd57jw8336+A9mLHCygvQb3IQslmUxwblGRdfmOfGx0HIG7D6dO/7U5Qw7tKgPkUi3CgiPip+d+vv7ht+LSqnhmf1TmDNQUvvlOdCFuGR35OkVYRHCembUKXl2P6K3awsfMnNvZ2S0I8AuKEoskBuJaIsnJ0WlxWPCJ6NlZ9fbyCZc2a6f+tg9k7z0Bc+2J40KnpadPnU+ynH8DU4DJvQ==",
+          "pixel_sha256": "46cebd99ffec71e13261cb964746c54f5fb9d2593f641c1623e5a9a3b3f5edce"
+        },
+        "pet/824/body.png": {
+          "size": [
+            336,
+            256
+          ],
+          "box16": "eNqdknlI02EcxreRQWq5GYhHqZVBmZhll0kHlYgQWUJFamJ/pBSaeWTSwouwdNlW7tbf2tx0l1PnnJvHdBqmzswmJcrUQiI7xEIhSKsnf4EQ0UE98L7wPvCB5/t8Xwrlt6KSl9MyJxcPhkdgoP/m6MsnU63Hwo8WU/6ig3sOxNZXNc4kHjtbXn5d8FGQxQU/swzCLB5iI86I/8Ru9A/YaZIZP716OQ3RVR4EV7hQ3JSjWWWBLJdAzP7jpb8NTKXSxDcF9ha1Bc8GHejStqOKVYV3r2fQUfcAikIpovZE5h3efShludNy158yx2ckpcs1wrovHcYe2Jp6YK4wYGxkEm/fvIfshgyV+RIQuaJP9Xe1SDgRX7TE0le6eeuFulmiUPyhraZt7vXzKYzahlFfVoPRpy/Q3dIPcbYAFddE0JRUfebmcCb1Yt37xW6dST4tMVVcx9HALGmE49EIng+NY8I+hmbCCIPECOXdmu+8KJuP25nFExdPJ8tbpSaE79h7irGKsdZU0TCvK1XBROjhGBjF+BMHhqyDMJUboGVVQ8lvAMEUQVEkQ//ibKzsWw+1t6sXss5nEAkxcQUGXi2IPOGMprDig90ygMHFvAPmPlTnlUNTIIP0jgaqYgXIubt1nagskbxMi0+pVhKqx9w8Tn8NWw0Fu3JafeP+wuNmG8jTdr8J3NM5MAubIGGpQOYTMsvekbyBX/fVxdllNbuEb9XeU87qhPXITM5Q2B+NfO009qJd2wHN4rytyTxYG3vBY4rmI8MickI3b4sh+VqOGoxVdD8G3X2Nta37lYgjHb6UksZUytU9Rfls0/DQJB6abTDrLVMtxvYpT3fPrWTP2zeFRJO8rkwLHw/vYNI7FROX7rtmXXBwUHAYg87woFKotIP7jiQMDzk+3ylli708vTYs7TkoYEsk2Tu5E39vv12k5+ri6v6rvxgZERV38UIK80fPz8c35EFtF7pMfVi/dl0o5R9Fo9GcdGq93dpqm3Ne4exG+Q/R3Rje5xKScpfe3wCxdKuM",
+          "pixel_sha256": "29d1c85c92e25190d375a38968359380ecefbf91cfcd4d83fc7e57681fdb1502"
+        }
+      },
+      "reason": "上游 Unity 立绘互换：823（尖角蜘蛛）与 824（地穴蜘蛛）"
+    },
+    {
+      "op": "swap",
+      "paths": [
+        "pet/1172/body.png",
+        "pet/1173/body.png"
+      ],
+      "expect": {
+        "pet/1172/body.png": {
+          "size": [
+            380,
+            348
+          ],
+          "box16": "eNpjYCANaKmKeoYEub5LSPZ5rKEhYUuKXk4OZj4XW9MHhgb2/x1cvP9394ZewKdeXEhIodImZMr+gv7b881z9qR72x/TUtdeIi4qZOns4XN/2qTIN0yMjCxO0m45Bdqlx1qNW9/3mHV/LdHMflJgmH55pWfP3y3GRf8vGtT8v6/c8P9y9uTPLIxMHCCzTU0NZoQGaExK1syY222R9X+lf8H/2a4p/7stQv9PsYv5P88t7X+rYfT/Eu3U/13a6f83GWX/vxDU/t+QX8YBpF9UkEeHkYGBqc245tcMp8T/fdYR/9sN/f43qLv+L5E2/58gofM/Vdrgf5Oe1/9mw9D/6Rpx/+u10v6nyzosQPZjmmry4Sn2sUD9kf87dHz+54sb/w/hV/jvKiAFxh780v+ThLX+91tG/J/vnvm/VD/6v52k7RphdhF9kH4lXmWbWr2Un51mwf8blZ3+Jwhp/HcD6ROQBtMgM3z5Zf/XqDr9b9X1/t+u7wtke/xP18z/AnQ/C8gMSS5JcycJ45VhEib3WsO8/nsJyPxf31H1f9O0ZrB+b36Z/5WKdv8nmof/7zQO/F+r7PI/Rin2Knp8mcuLV1/aP+e/O7/U/0+vLv3//unh/4IQyf/LZrv+DzM0uOAvaXo8VNryiq242XIBVgEVZL0iYlzKu1fZ/0/UVwfbWe7rCMZ7T4f8P3FQ5X9mquIyfGmFi5tVeN0qz79FEfovHPkknrryS/6z4hW5v2pu5rs1czz/uziIFuPTby+pGXTNuhUYX7WvlNl4U534JH5nasS/Pxq99v8K08l/FbgUHfDp3+BdceG8UuX/Rabd//N0VP/4K0v+3+A98f8jl87/t4Vr/gdIeE/Gpz9Yxyb7uH3l3zqNwhu7t8nfPHRM6f98t+L/l6P7/+/SKfivw6+RQyh/6QprZEtxSts7OvDGpSSKTMmOUdvkKWm53FREt4ORgZEVmx4APk4n/A==",
+          "pixel_sha256": "692124030e9660c429b4980292daf49b552e4fc96adaec09ff57f09d0d691ef3"
+        },
+        "pet/1173/body.png": {
+          "size": [
+            204,
+            192
+          ],
+          "box16": "eNqN0ntIU3EUB/A7TS2l3Fb2mM626ZZ7dK/upWtxtelSd9fmnDhNTSqLgVJb0yTWY8XMnguzVvaCiqjIjEwqCqKyCC0ogiJLqJAoiiL6I7LMb2gJo5j0/fN3+JxzOPwIgmBlJ+U4vZT/0bGc9m9ni7veVYqrDzAqfZ1Rm7nYRGYtrdfZ9p8qXNV7vKyhWyOWMkRISgVlh3frA/AIKrE6uQQe4XJsVmzDyfwz6Jjnxy2dB7fVbrwyNeNN9SEMnLv+PZmdQI15H9k86CVt8Kut2JhqgHtaOixT+KjkGeGVbkCbuhnX1C480q9Dv8CH17q9cGUwgTHvkjY89GWUI6Avh19pgZMrA8NOgpHNQwE7EYt5eWik3GjPcOKOyo1nziBaqfKrY54Xy0tfI6vvc8vsaBTRqJkqQde+ulFfwU/BvUtHsVKjQVVqKU5RK9Gb7sEZcumD0BuwCCJazpHZc3n0iRXytB+fBm4iL34W1hdlY3h4CAc8DuRzBKgQ29Eiq8Z5uq7/N/snrGBT9s/6hZmj8x1iIQaeXkEtrUBwjxaXLzBYkWVHzdwlyObr2iWTxaV/N7AUCb1WufiyKT5xaKTHyB52hRA9fQ48uKvG9rWmDyX84j57sv2xiqNaRYSJdUbBdTNbhPx4PhieBk2bNLjWRX9VSDlm4j9SJVh29pzxBgLkETBJpvsmWvuRPyNG8z/WUcz2PjnYgg7HaTSpd0HCFTWkzhbutBjmPI6dGDl1PDuTG5dVu0z++Xl/Grq7FdjalNgXHcXiRkVGsFWU7v0ig/JFAneSMJzXKaluFZX5cmbCBFImjimKjCBix2qklLxIkTQKc+ceC+dtixZ8MRTahg3zM3vjYqJFE1gsjlws8kglKXU5eebBEW9mtB3hvKdhYeeh1rJBlWy668/fiqpZon/LWK0oMFuwyVcOpUpYNc4JIiIIIi70QcSfRO3YktvZFizpoWlJbWjtF/+LIcE=",
+          "pixel_sha256": "9b9104bdd3449dac40605dd0ada85e0fa2adf0c9ce6cae00d84833e044a19368"
+        }
+      },
+      "reason": "上游 Unity 立绘互换：1172（阿彩）与 1173（彩色菇）"
+    },
+    {
+      "op": "swap",
+      "paths": [
+        "pet/1287/body.png",
+        "pet/1289/body.png"
+      ],
+      "expect": {
+        "pet/1287/body.png": {
+          "size": [
+            224,
+            232
+          ],
+          "box16": "eNqFk3lM0gEUx+EHP0GHUDC1ssLFUFNSzJa6dZ8zO8QOOsyaK0OLcqvW6MJqZll22RpokZqaAtGBDitSIM1IUoEyO0bHVrNaaX+0dX+TP/zHNN9/b/t+9t77vvcolH9DLOBKaQTVty8fN4I1tXRb7KtZIt4WyhDh5RzHpv2M4rPXeHM/Bi24aldC12geM7GXVw/FM0kiQLdr8u8FMUH6uFD+jn2pCY3nZSI7lUIh2L700KF4Oo3g2goW/9IrZbAW7IbtlBxFG+I/zY4MOcPxY07sJ6eODxdkSpYk5YoiwqTxwtH7ty6Kf1ubuxG2vPVwKKOhkSdBvXkBTqTOgWLDCpdsY9oVfVXp8y2ydNu0KXFHRJFhK8svqnost6/DelWDOxVH8NVdid/WDEArxvMzsdAWZOBB7UW0N9+Es6UBJqPue0rywuMEQTC8TZAkfbhYJJSf3JPW1Xx+PfCyCnBsxq+KCTCfTcPNQgVMqq24r9+LdMlUE4PhM3IA3xk521a33bpagU/VEvQYpGi3lOHLnz8wVpbAojkM5+0LUGxKaRjMOxaT5J9Wbvc8cTah+90LWF54YHr8CA+1pbhXeRbn8nZ2+PuSIf/dnw/JWSOZW+huseG++Qo6m2+h1aRFR+tduBsN38bzA1YxSII3GE+lUmlcFhmjU+fAfu04HhgL0VBTgsa6Mrj022HQHP1I0qjsgdgxPL+4annUm6PpM552f3gLT20+nl3PRWfbXbx216M4T4a1syJuZM3hF7MYZHD/ujnJofad80NsGQsTbD8+v4ezyYwOhw3dH7vQXiRFZ74YmdPHWmqyRT2HlgrrvTfZxwsC/BdHjGIn03vvf8ak6ANP6vRouqyGy3wNj2uq4NBdwKU96xDM4ywP8mfEzIsMVMYLuJkDzhHISzyYnWV3GathLVfBY63DDVU+slcntfb2Sfbphvn6DPoPdILgjOSyF62aKTQEDWMlTg4fpYgay1rWX/cXEnZPQg==",
+          "pixel_sha256": "470bbd6921fff185f0561de5c033fc67de38b1e41f77976f570b24e8b892d253"
+        },
+        "pet/1289/body.png": {
+          "size": [
+            232,
+            244
+          ],
+          "box16": "eNqFU3lI0wEYdb+5ecxtHtNw6tC8c9rySmXNC4+y4bmczk2XjnR5zErHRiIqZVLqLA/ELIgSSyu18CBGYuaBpVJp6R8mFBLRXyEFIb6UsD88v/8e33t8fO/7noHBzrLleJwkG1IZW9jEzMJZmtc27ceX6wwOLBJRWjn505UbpdpEBJlipii+v8iy9RR6BaUNHKgmEZTz2kF4BaX3OXsLlPFSzWCh9tWPzR7VhO54kJ4gG9IqakdXK1tGcE//FbrODzhXNvqLK5A0W9q6xGzn0xjmCms7hwpTOiPZySdSGyMuX1TXPkVV6xDCkpTI1DyCXN23LinrR0h80RLbybXrSEDInKOn9yzb0bmbYWF5hnuc//2YIBLBcVIkZ5RAe70JcWIZvAKCESxIQpqoBn7hCfAVRME/PAY8fsQfjptnG0EQVv92JhnT6EyJ4IRoKVGswcWr9YgVZ8HTNxDCRDGkimHI0uqgUXUiOir7LUGQrXf6RjKUyYpG6nQPcSpZhNgUCRp0VVhfW0VZeTfySybQ1TELdUn98l7eGZIprMws9bvx13p8XPiMxZl+fJrqQvHlMRSVzeBWc8c3JtOKt6//BJkWHS2sGJ+cXhsaGsfzgTdovD2B3hdTmJv/Ah+/kGK6uYXbfvenGhmzc5SlUChvIONsNfIK1JBIc1Gp6UVP39hvE5oZZzetKZ3FO53ZvsL1T15QVtQiKfcmUi48QGp2AbLkxYgVShARJxvj8eV3mCwOf9tgcmCYauRooHyY4+r/LDW/BBKlGuJcDVTXGpEobUa89Mm6u0+CPlrUtBKV0rC88dvMLbkZwybU0tpFSCIIIzdeaFH1XT3SVTXIKq3b+L9WyC/VQVb6GPbuIaqNbLFs2N7Zhz1iGnfbg8myDxTlaHsaumbWr7S/REvPe2h1PYhLK5ynUE0P/b8XxZi9dwrJVKaVHd/Fg9tAY7AirNlOGQ6OztnbeX8BQs8f6A==",
+          "pixel_sha256": "1db8225ecabdba07411be21bb736f0fb6f861ed496031132229a54454fdeb1a4"
+        }
+      },
+      "reason": "上游 Unity 立绘互换：1287（卡萨）与 1289（波萨）"
+    },
+    {
+      "op": "swap",
+      "paths": [
+        "pet/1288/body.png",
+        "pet/1290/body.png"
+      ],
+      "expect": {
+        "pet/1288/body.png": {
+          "size": [
+            524,
+            456
+          ],
+          "box16": "eNpjYMAEHu4uhQ464ml2+tLRYebivRoaatb8fLyKDESCwvysyfPacq/tnJj7oik/Yf/+3VtfSoiL6iQnxjQRo7+yNHfj4ZVd/x6sLPx/cOuif44ONsk8PNwiqxbPuiMsLKRASH9LRfbuYxtn/7+wqfb/iY2L/p84sOdZU3nmts+fPvwLDPRPJqR/cUfhi6un9/8/s3fZ/2f3bv6/feLg/6fXjvz/8PrpfwN9XSdc+kT4uZSYmRi5csKdjx1fWf7//emO/wc3zP+/fk7f/xu7Zv+vyIpZjk0fMxMTe2+S7sqPi6z/z01SPNSdE/T85tG1/z8+2PT/zK51//evX/z/2vbp/1WkheJ0FITMPfUEooD2sMP9G68/f2ml9clLU6ze7Wyyf3NzfsL/x8f3/b+6f/v/k+vn/D9/aPv/jRMK/sVaiU+716P16fkK7z9ZXip1IL0q4lyGznoiUVkeMh0xDvJ9G9oD3m3riPh/Yv3c/w8Pzf//eo3f/2Pziv/Proz5JsjDrr25xvDK/k7b+9Oz9TdpKYha+JuK5iqIcRspiHLoBtrpLJmYF/p/9YTK/+eObPh/++jy/3fW5f+/P8vj/+K6+P/R7iZb1CS5LPyMRXKstIR84uwkKzSkeZ1ZmZm4hfi5Nbqzgv6uaU//HexgsDQ93n/9xdMHfpxe2/V/bbXbt/Udqf/nlkf8dzBQnsrDziJhpSEYGGAmlgsLA2t95YKerOD/5TFuF0B8Y1Vxx/NLMn9ObC26M6k1/1ZvTuDPUwur/08rDf/AxcGqALJTR47fHaSWCRhnHRn+nxqSfF4rS4n4gMTqo40mpjgr1Ea46Ze+WJv4Hxi3ToXhjud3T87772Wp1Y0S7wLc1jKiAmFAMwVhYvoKQq4gWlWC23RNg9dBENtcRyH16IKq/5WxbndYWZgFYGqZGBl58KVHAxVJN6g6dj97/Zb2TP9PmvLiyQxkAqA5XPzcHI4gNgClNi8G",
+          "pixel_sha256": "e6bbac29b64fde5172379718e053a1897919f27c8062178d616730b922eab523"
+        },
+        "pet/1290/body.png": {
+          "size": [
+            548,
+            480
+          ],
+          "box16": "eNpjYMAEQuKSuQrK1qkKylbh6rrBfVw8vOYsrGwKDEQCGWW1fnvv7KtlbXuf6duE7NMxt3nOwy+gG5Oc3kSM/vi03LUBUWX/8uqW/rdzjvgvLC6ZwsXNLTJ7xfpbIqJiSoT0F5a0bu+fsf5/QUnF/xnLz/7fvP/Ui9y89u0v3n74FxIWnk5If13Nqsf7ztz7P2vekf+X7774v+PUk/8Xz7z7//LN5/96BoaO2HUxMvEKSWozMTFzBnoVHCjPW/Y/L2Xu/5jE2v/tEzb/37L82f/kxJpF2HQyM7NwhCZ1ry+e/Pq/a+i0E3FxE16ERVf9Twmp/e8SmPo/Ob7p/4YFj/5LSKjHispoWypreyUB7eGA6fePrZmTUjX3WFbPkRcpxWue13Zf+t+3aPf/9Jrp/ytbNv1PTKj531t3+J+mblBfSu3lLw1LHv5y889tBce1qIK+spZtuKFjfIOhTURvXsHGdwEhrf9LG2b875l57H9Uxv7/iTmb//fVH/rCyyOsGV644ERu29a7/imdqxSVtazVjDyz+UVkDHmFpDWtLWKX56Vt+J+TNu9/TEzG/8jovP/RSZP/hyRv/N/fcOZ/uF/dbgEReVNlfbc0OS1LHwOriEpBcQUbRkYmdiEBSZ30uEX/WiuO/7Q2j52mo2s8H2jGt8CQ7P9+AS2fy3N3/s9JXv3fyjRyLgsru7CUkpGvmrFXDiwMDHW9KjITlv2PDe2/AOIbmVl4zV+58beNreul8IjEuynRs741lZ38X5a16Rsfj4gWIxMTh7Cksj1ILRMTC3dM6JQvsaETH0qIqTmBxHJLqyY6efpm27u45x++cPMf0O/G8aHdJ3rrL/73cc6eiBx//HziFgL8Uo6guIeJySkpW4BoEXFJjQmz5u8GsbXV7aNndd77n5+8+AkbG6cYPOUA/Y8vPSpAzWJkZGQ21vPOSYuZ+Vhe1jCFgWzAyMzNJWgCYgEAVQAZRg==",
+          "pixel_sha256": "ef67a812a0c1a2a4922615ff71bfe61e5882bec8e1d0cbd15d0a777289f293cc"
+        }
+      },
+      "reason": "上游 Unity 立绘互换：1288（卡斯托尔）与 1290（波拉克斯）"
+    },
+    {
+      "op": "swap",
+      "paths": [
+        "pet/1425/body.png",
+        "pet/1426/body.png"
+      ],
+      "expect": {
+        "pet/1425/body.png": {
+          "size": [
+            236,
+            420
+          ],
+          "box16": "eNpjYEABjIwMDEwgmgEPYGJkYAVhFI1AYSVuFiMlfg4rXjZmcWxmMAP1yHGz6tmLcMVL87DpAy1igckZCrNZr9UXOxevIDJbV5QnkJ2ZkQ/NfOYAWZ6k9aaSZ8sVRTYYiPKEcEDVAOUYJ2sLLLtVpP10rZ3kNT1hLj90/VpcTEZnfOXv3a7Ue7pYT/S8rgiXHxsTIzdIToGHIyNOiudhhzz/rzRJ3ifCHCzmyHrZmJml9Pg5O6arCX6coSfys0SS7429OM8aRgZGDoi/mITdJKX3F7t4/k918/8vLigWw8rCLCkmyGkoxMOqI8rJGVeoq/2/RFXxf5GK4n8fRdW74rzCYShhysQskjdz+7PaNaf+75nm9OnzYpX/e/ud/tdGWv2PVJT4X7Hk8P/kWcf/WwWmH2RiZOLBFi+eCflrr+3P+P9vnuT/jvrY/5mNC/778/D+99a2/h875eB/u9D8y4yMTNzY9AL9wl4wZ+/nK3tT/n+dKfk/vW/R/8ymJf/9hMT+e4vL//eSVPwvIyRVii9dKOpaJScXlL16u0z3f3lh5P9we9//fjLq//2FJf+rispPZCAAZKVl7NYtmX/v+LY1/3csmvV/xaSJ/xPtXP47Sas/AbmPkH5NNbU4DyfnZYVKor/XWij871OR/x9v6vDfXFjquJoQV6SkAKsxPv1JxlKnw2WV/8frqR5dZWr6f761z/+i6Kz/5qq6pwqMpf8vLtD5wsjIyINLPygd8LFzOrg5uzafOXHg/6HjB/9PnT3rv42VwxQJDq5UIU4+H0J+AJrPkRweNm9XXND/pZ5u/6f5+/6PDos5q6qoFsRABGBmYpaoriybt3L5gjP79m55uHnTqtsJ6ekblHHoBwDKz9Mj",
+          "pixel_sha256": "b4434ad9f791dbe76387ff03eddf46535c9d53d12bcfc32fee8d791de63c8a9a"
+        },
+        "pet/1426/body.png": {
+          "size": [
+            168,
+            240
+          ],
+          "box16": "eNqF0n1MzHEcB/B7jq6Hu6t+D/fw+1W6zqg0erTlSB5qHmJjKE1XphTZGYUexXmKE122UyLCWh5KsxkjPalTMypEqbb+MIfN/ONh7u26jaWF9/b56/t97fuwN4fjiEDA4/v6uzinJxKyG4cZ6t1BpfwDPcV5Y1BgcH5yUlLVOkJyKYP2bMpTkv0lLP3hGENb57q6Gygvak1h4X5rnaEQtT4qnJbTKCIp7PQicctUjuGRfnR2t6E0Ph4lKhaHaDkMJOmYHQT5LX1zWst76zDutzchK3MnNJRfpT/lZ9TQ6tJkbfRodV42ThmP44DRBD/S96yGUpvC2FlNC3xmj6rdvcxCvjA4hyZsWSyLJSHatzwej1ocLq8wp8qHV/tQfddYBuslMgSwMxu5HK6IM0mipJLz1SoF4pUa6FYG9Hy7PgM4R+POXh9cDpuJNKkUYd7BbZy/hM/jMycZxZfiAAafW2Mcdmy+nqVRow+C3s8bcf4R33lcnmwSzrVHvDpm2dMzlWY0Vyf89pYLiTDV1SKv4AhWBGohdZYkTMQxUdr7gRGxDVurOlGcGYkRo9Jhf1TSGDT6otywAYW3h7DlXBdmx6W+oigmR0mptv/yaam6Bw8tFmQX5aE+X43Bsum/z++viYWlNAi5GeHQX3yMPWVXkX/UZHMTu4X88kK+wDt7l77j9UAPRkd60dtZjxfNZgy0mNBvqcXLrga8ft6KJ31dOG4yfwkOmqOf7A9dxK7zQiMi9yenpNytKMvFlfNFuFiRjz3Z+qGFsXHl09QanYAv8OL8JzKxeNtBbwY5Kk+keEiwVCL9GuFPnbD/scu/nNhJFLo1Wnazz0DbnrU34uPAU7Q130PpAT1GTiqQtWJGr0ggYCc6EV8YsNaDaK1fpEDLbhIlukArQxKJxTmbfhwq0iEyNLy8SkdZuw0UdNo5Q/au/PEGqWhqwjqJzLacYGwhcnWD2MmJHevDrSy57cwW1aex/WrSNfeuVolVMgJKqXzfxDvYO0+M75bdKApWej4iJaJFjnUu132tJ9ERJXZ74yp0mj/e/gQ5uVaX",
+          "pixel_sha256": "31767065eff023dc20ad3fb1961b0815ff50aea11ebf22bb2fc4740341a19989"
+        }
+      },
+      "reason": "上游 Unity 立绘互换：1425（维恩）与 1426（维恩尼）"
+    },
+    {
+      "op": "swap",
+      "paths": [
+        "pet/1725/body.png",
+        "pet/1726/body.png"
+      ],
+      "expect": {
+        "pet/1725/body.png": {
+          "size": [
+            188,
+            248
+          ],
+          "box16": "eNqF031MzAEYB/D7Xd11uYXU7Ig4HTqXWN1dq91NO9ldqa7IUVYkL01nXW5C6SqyxJVkljSnF70p3UnpbZIoyUrqvI2atNG89zLJ8vuKyZoZz5/Ps8+e757toVD+XiYMKlcR72E0m0X1+dkgKLOZLJqniRlhR/l/Ee6Jds+SXm4CN9iySxLJq4xodif1bzNgYUvb9jdAm0Z1FATOz5Jo2N1uh+b1+JQswvorS8h1Bg65w7gSoe3LEZwrGpvIwfrTijxcU07c30we7FyNiGZXhDe5QF7EgShtNumVxyblxRxsr+MjINPxI8+TlUw1JWx+BzWhLM0sSh/I6lZj33V3nNYISL3SDeWJvtAcF8Dj7DzSq2AB1hYshP8lDg4b/RFXFfTJworpPiUCdRqV6mdY5Tz6NTUMoyW7QX7+hPGWIuhPyuBfthQbK3nYUMHFrpsuKB6IQ0mD7iNjOk34yzPS7O1e5CskeKzdirFCJUbL1Di7W4YWdQDKwpwRmu+A/R0eSH7uh8ROOTJyjz9ZuIKl+rGba2Me3ROvwIc8JcYLovCtIxbfCg9gLF2J875iXPcSo0vghDqJI2JEi94SppTFk8HXu1nmv7+nwefXpfjSdxH9qWKMRK/DYP0xDD7UozdTjkcKIZ4I+HgmkSBF6PJ06u1z1Zwvr2u88a4lGE8vS9Ff6IZXem/0NinxpjOaHO8MQXu6Ax76uaJvy1YoeLycqV7qNCOjO4sPo06ItjQu2nIC8TjbGUPNGzDSHIDhehnqEthkV7gI7fEH4bTSLsWETrWd9GzWzExd2RZUVYSj+0E+RocG0F+jRvspB7Rq7VGrWUA2pjiTjXn7oKsPR0yVDEwrmnzS862sjz4K8MfdEC+cMwRCVxwI/e1DqG2MRHmpH+IusKE6xkaSlIXovbaI1a6BFYOx8fefUCj2xjNnMNzaioGT6RisrkZPQgwMMTLEZguQ7GkDg1SKtmQtbkTsQSSH0zfBzKfewMHcfKeSNaf0olj8qjchAUMNDRhuuoUOVdSEO4E78Um4FhQMLV84Yk2ne//r7+gEwRMymSrV3LlXjyzj9fpaWJTb0+lRZgTBn5ib/gm+A6xqo74=",
+          "pixel_sha256": "5189a1d6b57e871a3ccee009526c8a55f023659c8545e273ac82250b0e2b9e13"
+        },
+        "pet/1726/body.png": {
+          "size": [
+            216,
+            268
+          ],
+          "box16": "eNqdk3tI0wEQx/fbpj/3+P02N2ePZaaWjrQtbVaGkZGmKZohPYWViQWtEjVfmRplktkskUiytMTKKCUztIdRGtK7LKiMMLSciVtuqYk59/tmlDAkIjo4uD/uc/c97o7F+rOxCZa86kBA34oFVBrrP+xQoP1da5MS387K4UQSQf+AELbtm5c7DI1pBLAkCOEmINZM0jZtEivO2yhrC5nLS+ZyWe4kj1Brt4ib3td7Ym2A4Cqbw5JTYu5Cks2Sa4IlhRXaqcbJ4x4LJJ8atgpw9JTk+5l7Mks34wEDE4q619OsZfVehppOd6Y4guy1ZktRFeLQMVk8bUcos9V2bbU6KZrf0mgwUWgaE6HRQuGyUYALt2hc38xHooJ8yCVYzrasI0ksehLNG7q4Zy4KUoJgbY+BtUOHwefpMNz0QfoGFfTnffA5wxmm9UJEuUtKbPl8ld0Ds24fvuYrYW0JANO6DMyzWDAv4sbjJbijW4r2pJUYOKlCbxwfXZsUIDmEzwRfHcjRD+bJMHTDH6aGX26u9YW50f+X16nxrXwdBg67Qh8vxKDGE058TugEH+3CLhrOEsFyaQ6sNV6wnpiJsRwnMHdVYG7PA9Poje8X56AvVwrzXhnqwmf3jGOUzQj22ihJdf9uIUYKZBhNE49r94MlkcaobiqG02j0ZjjCqBXjWqqiS0xyVBNgmFJwJDZYmrfKlbsnSM4pbYvmoWc7hZ4kEXpSRPi0k0anRojHETQ2egjrx49MZLv3MG+H3OFMCUZOqjFyfCE+JUtgLpwCc44UpkxHmNId8SWSj/ZIKb4e9MQJf+Gj0tVUy4XsWa+ilbzyn0W8aSJxdAeF4Rh7tO6UMl0l86G/txr6skB83C9Hfwwfparp+sokxYeRSj8Y15O4EkK+43EJj986OGoREb9YzE7wm26nfZM1hTEUzoNxFw1DlhTd4TMQq3A5vS1Acu5lgvNYnAu34m+PJCHZizR+DsVFy3n3y3ypj5eDlWY3kSD1T7k/AMCeZss=",
+          "pixel_sha256": "f37d043f60549f6a2f21524c6018dc611a0a6c675374d426b3b90afe107657a4"
+        }
+      },
+      "reason": "上游 Unity 立绘互换：1725（弗莱尔）与 1726（凯尔）"
+    },
+    {
+      "op": "swap",
+      "paths": [
+        "pet/1873/body.png",
+        "pet/1874/body.png"
+      ],
+      "expect": {
+        "pet/1873/body.png": {
+          "size": [
+            304,
+            476
+          ],
+          "box16": "eNpjYCAd8PJLefILKCQRo5adkVUTTYjRxKl4p6Fp6mU82jh4GDlsciU9TsQI2bzhYGT3gEnIqthVeMWu+2/vXP8P5BSoMCsQ84P0ATGLP6/R4YkC/n+b+V3/F4k5/y9XD/kvLaZZoWuRttwtYtk/G8fG/87unf8ZGRgVeHglozWNwo+4BrT+8w1p/u9plvNto2Ti/40CUf9LeK3/F0i7/s80Sv9valv138O55H+qb+R/T5fc/xZmqddB3oP7k5PfwNzIcYO/mf/Pdmm//6WCdv9zVAP/u1sV/zeyLP1vbZ33P9o76n9CYO5/O6v0xxxsXOronubkFjazcm347e5Y99/Xtem/lXPDf4/YDf9N3Lr+u9iX/JEQlg9nZ+XUACplQtcrKCRlm1sw+VF92YT/Hc3L/jdWzvufFBj/3ylo2n9jl7b/5vZ1/0UFZCNwRdOqGV1vr+5e/v/KjsUQvH3R/0uLOv8fmdrwvyC5/r+xXe1/TWWbXlzxtW7hlDfI+i9vmff/4qKO/xfnNf+/vnLW/8So3v/iQgrRuCKcn5tTuTDSe8ne6Y1/Li5s/7+lJef/xfmt/y8vmfB/2ZyF/628Mh8wqplnAZUyQ7WwqctLZ6B4gkPATixhxn/purX/tWuX/rfO6PhvGtr439yv/b+ieexdRmXDFEZOHkN+Xm6VlurMHWkhXkuQ9bOx89pZOpb/d81f8d8pvA/o55r/Bpbl/508Cv/r6vv9l1U06vAyl1s2r8D+477Z7X+sDbSrMONBviwgsPpnanDGdSV1n60W3t3/LWwKfqtr2pxV0bBdaK6p2iYvyu/FxMgogK5XQEDMy94x6r2+WeAfCXHtUpCYtJzJfFf3jF9CotJNBPMaB5c1JzePLSMjoyBMjImJRVZaRmeiiobFDVASQ9cDACKvBBY=",
+          "pixel_sha256": "f2651125e1251ba9086157ce11bff7065ecc0b9920e7085115f740e8b1d59ada"
+        },
+        "pet/1874/body.png": {
+          "size": [
+            228,
+            280
+          ],
+          "box16": "eNqNk9tP0mEYx38cTDFDJYWamJKIhBgBAoqIIopH8kBNSbOcJiZzK8UMTUsJ6eCWoS6bJ7TWtLK8aLVVq6vuykS0mzYv/Avact3ptx+1urBhfrfn5n2/n73P83z3EgTBIX7XX9EptAQGLVRLJSiHiG2i00OEAolxJKvU8ZXNFg5y49QeQ+U4BOKqJUZotIlCUNiFwaIPFyO0aIgt2opn8Z0kxiYr7IjUeF9fNb6pLhlGuWkINGqQkjzfl5LavCHN7IZU7wKfp5nV7k1+M8Q6juZIDepiDJtxTN6DJLF5RVcxClV2LzIMt6BPP7dOslR/T3yhyafSOSBR2ZCXYcdwTA2GmcWwhqehIbEch/nGb3JNFyRp7fD79IUDiOMIO//M5O87WWb5LlV3QE16nsQ2oO1APioUVih1fZCrL5OsDcfIe03eDeRnWv1vh29bDUOcemY1x/wYTRIrtLpe5FbPQ2eegzzrKjLlp77IhDljIp7aTaft4RH/ilFU6f5hMN5ElmkSBTXPkV82iMLTC5Drr0Mhq10jdlBEJLem2jKDproO2GxTsDRPIUdvhbpsBMoSN7TZXSCziQ/EW87Wvlt+PYuVt3PwvZyG19OPT2N9mHAOIk3fA52hH2EMVkUg3tna6F19/xS+VzPwvZgkeSe8kw4se1xwddxFQfEAmKFRJwPxiVxO5YLrwoZ32oWlCQcWx3t/8auP3PA4RyEW5D4jbcE77YBKpUQpSszr9XYH2nv60NZzHY32O5AqSxeJXSg4JMJwNMsOVss8uLX3IMntJDO/BF3etS0yM/H/eCo1iMdhi0fP1/ejxXIbqWTuSm03xCnVm5HMg5bd9MBi8a/IVK1I4uk+CkRVa8r01i1OdPJD8q9Id8NTKFQO2avCPw6Dsd8oEJ34HMVKaA/k/wkPbw+6",
+          "pixel_sha256": "97b48a075dfb5a3eabeafc57ca66d703b2df4f006ac09d8236bcca09515c647a"
+        }
+      },
+      "reason": "上游 Unity 立绘互换：1873（拉美斯）与 1874（拉美西斯）"
+    },
+    {
+      "op": "swap",
+      "paths": [
+        "pet/2973/body.png",
+        "pet/2974/body.png"
+      ],
+      "expect": {
+        "pet/2973/body.png": {
+          "size": [
+            860,
+            816
+          ],
+          "box16": "eNpjYMACGBlZ7Mwt4xUFhDQUXO1TjNdP/6A0s+2BlKtDFkgWuxZGJjVjA1sVbS1zTT+/NJvrR/+HHNryxfvwmv8hfbUruMM86mQXdf7M7Mqaj02zoJCQZHBEWG5YfExj6PYZ55RyU1vW7Zjx7/ThBf89rKwibWxsggObq+/lPtv8v+XY7m/rtm64JyItrQLSzszKylmal1EXFhaYWtdTf6h8ReduLS1th2UrFr7fdmDX/43TZ1w8cnDfT/dzB7/Zb1l+s2pi34H+aZP3mNnZ+CA7Q1pI1MjHw70p/8Ler1t373x65OKW/8evrv4/4cqR/1uPbH7Q09q6ZFZ3/36x6MSTFh5u0UKSEvJwzWLiZhqqWolnWia+unzi+L/Dr87933l5+f/X1/f+L3l85P/918f+ZS3pvSQ3d+Ff/rDojQzSsu4MHJzicP2aOpks5TW/nQ9s/b/01dr/dTfW/D/8eM7/a+8O/T/96tj/S7+3/a98te+/5KZN/wU7+n4z2jt1g7SZhIcXrzh6+FvVokW3WSJj1yns2PbP+Oiq/zMXdH6++3nV/6en1v2/ev7Y342fNv8vf3Hov/yKJf/YHF2nRavr54D0s/HxiejHRjc4xURV64WFdQhPa3/jt7jnx9ZTlV+vf1j6//a9Tf8PvNn/z//a9v9VS2d8VUjL3OmooBrFyczCC3M6EwsLp6adZbR/a+HK3ivLX0j3ZF5KvT7p/5K7Hf+3ftrzf/mnw//998540Dq/aD0nKys3SI+ZmZndltWr94DYciLiBitqynfP2TT3+eZ9G972ndrytePK7v/Z51f89320/3/Ms1P/+XNSJ9numPmHV0xUNjY6Mrejvna6grw8OP5N1TS8riUV/Xq3cvH/KRWlC03DQktV89KWizY1XhPbvPwed3BAR8Xpg/9237/wf/be7S8qiwq6WFhZ2WDuDze3yGkJjV9/pqH99cy+1nkQTzGx6bk7ZcdUFm0raKnZMOn4/v+1a1f9P1Nc8d9MXtGbT05OCzntKBgZOiakJHbk5aV3IIvX1tds+3Tm+P/uNbMfHmrt/rqprftmfEXJXFFVVUP0bMDCzs4lLCqqwM7DI6GuqW4xf8GUbXOmdC3x8fGM49fWCcjOzFzo6u4WwcbFxc+AB4iJi6tlpseXCPDzCYL4rMIiuswcnPzAfMaErhYAa0yKcA==",
+          "pixel_sha256": "b5f675f4594d4cdc2b88f64b41f92db6c083e19a54bd584b0e35a8b64a163ccf"
+        },
+        "pet/2974/body.png": {
+          "size": [
+            420,
+            520
+          ],
+          "box16": "eNpjYMANZNQV7HS8nFoZmJk5GQgAcSVZGxAtISqm3lZZvdRIzzjBprfrJpeauh9MDZewgBqQYsRql6f7VKfwsOmn1q9/sf/4yf9VK7f8f3Dtzv9L67d/87C0KzINsi1uX11yyDnNpwGrA5hZeGJLc99/vbft/4Ldm/4fv3ji/58Xb/7/evLs/70N2z/7xiVtTvhw7L94VkIHulZWPl4VZk5OiTn5Vmc/XGv8v+bInP+HHpz8/+zhs/+fDpz475mXc0G8q+Iat615LAMjIwu6ftdE9w6PovCl6oGevaeu7vm/+Oz+/xF79v0/cfHo/4sPLv+fe2b1Xwk9VWdcfheUFFYLPrH0qd3OOb/rtqz7fubxxf93Lm//v+BQ9/+Jlw/9P3xx8++iKbVXRHV1YyUUFc0YkeKDmYNDiI2PT46Rg0PA0squvnzR7FeHNhb9f3mj9/+UCwv+P3n65P+tI1P/dyye/b943eL/qbUlSxmYmFhh+tVcHUq2H97xnVdISMXO1bP68PpF/xvmTHq25sy+X2c+nPu/58rJ/z9evP5/a82OT/mJGdu4uHkURKWltMqaqxcmLVv8SEhNxevR48v/NSzNk/M6G8/EFydeMijMPlcwf+qTww+v/K++sfV/9KrZ/6ctnPtOUkfTj0NQUPnE4T0fnj2/8d+3t/e8hLyCxZat619w8fNJT5s78fb+aVMfqbg7NvqeX/8vcsHU31Xrl/+X8/NdVLNp8o19x9f9T1/c+7xv7vRL0zeufSxhahYG8kNee/ve5tKSgzMbG/bwCAqqKvm5l7kv73+W1d12SLWg5D+rnGKono6m193Z0z9fOLzxf9WS2Q90HZ0y4OmSl1d8y9KlT2RkpU1cYiPabaoqXqmnp5ytXNn5wqOl+isjG7sQMN6ZJaUkTc8uXvShvqtpB4gPDn9+fk0QnZ4ZO41dUFgfKM6kbGwUlDyj4sbEizP/y9tZ5sPs4ZWUtps3fcLl6PTQepiYlLlRkriFUaKQrLQ9MH+o6tnpBhVPz9xWd3Dyd2V3u3zkdAKK97kL2w4qqihYIIuL6Wv5WRfHLQ3vy9sdUJe0Wi/cq4FLREgZPZ0xMjFzRMUFdiKLAQA/Q2Uf",
+          "pixel_sha256": "317caffb6ec2b5c357094ac881919d9a40f425e32ef4ccd194d6519caa4fd939"
+        }
+      },
+      "reason": "上游 Unity 立绘互换：2973（仙女龙）与 2974（仙化灵龙）"
+    },
+    {
+      "op": "swap",
+      "paths": [
+        "pet/4026/body.png",
+        "pet/4036/body.png"
+      ],
+      "expect": {
+        "pet/4026/body.png": {
+          "size": [
+            432,
+            472
+          ],
+          "box16": "eNqFknlMEwYUxnsAtiCNHFVidHVAGzQ0TFHQSqCuYluVo0ym1i1WIuDBDILxgiyWKRsWIh4wxlHbTo6tVYcGEYirhUo9KBQQmKgoChUNyjLkbvutLCHZEsi+5P3xku+XdxII/5UnleknDTS0ZK5paU9beVd/XFihiWVlyoLpX+31dGH6uTjRFxLm0KcL1nO3C7IvKMInID/Yg8tJL6HaOQ7lVuBi6NAok7Flq39AtGg21tVx0eIvfc/lJayq0uYldyJfroG8rBI3agxQpU5CGtI35O0WFr5lfbrUkezsMsMRCSQyncJawfGKP1QWNwplcSMuFqrxy2919qhF6dVqKBR3UHKmG2c3jeHshg8jDNrasBl+IWV5QMVGK1RRQFXFH6iubUaxsgZ37xmh1TehqLAOl+VVtobmDtzW9CA32oLdG0s1gV7bv/aiLmcvdV4dIlx6Kidh5Q3tlXOvcaVMB0VpHeoNLdA/aMXvuqeo05nQ1N6NRuMLZEb8haK4MZsiwopdzLzif0awa92SfalJQfe7stJqh9WVWjxs6UBTayf090wwdXRDXfYUZ469RzrfbFtCC+S4U7xZVAd3zzV+YknqpWvXv/u560nwit1xwZHppw7nG2Fse4L65pfI03RBmqF77c8QSnjLThbwWRkFDM8gjs/8kPDp2iK27Kde88RUQ6vFxvAI5YXnPh883TSFbcVvsf/WKPjZryBKvaVzIFGp5Rk97zS3+wai/X/IdyRRnaf7ZtMjY8WrflT5uIbxvUOT0ziyXiTmDoznKIchuf4nNss/YL9mcIztFSO+dML8sboPiA3KKbSXJv7r/ESKk5u7oLz//Z6GEUh4dx5nJg5DXD4ITsEbcFX9SCzRN/rSuAIuK+nIYpeA1TN7m+GF/Li9m9ut4BvHJ+MDax7Itk0hvvAdImqG8bl2BF+0WSA+ev7CXL8r5CUcSO61gd8xaQn7JOXboyGmZ8fU5iHlgA2SbiuyzFbs65yccqczGLPxJKKDAy/l10rRkA2+Hjwh0Z4f+P5RW0ybFQKTFTv6xxGVVVtvd5Lm6mEe2ZUm+EZdFeSTcHh6P/GJmpvcR1ZEGSYsohRDpwfFm0n4H5GJTvP8aJuip/nPlsXsXMeRytj0mF0UMm3BbP6/AaZqpNY=",
+          "pixel_sha256": "39e5b352f91a7ae1664aae07f6864e60dce04fb04ae55a9c9df8570d419fd10f"
+        },
+        "pet/4036/body.png": {
+          "size": [
+            360,
+            436
+          ],
+          "box16": "eNpjYMANGBmYmFT47N1V+Ry9gDxGBhKBhURyXorWukOinGrahNRysgoKGYiHxrIz8wmwMLFzSPMamdfb3X4ap71kPR+7lIwsr4mlv+nitc7Kte38bDLyYOchATvFggo3g+6JqkLOHq7KtV3F1tceT47/+7/V8etfA4mIZBe5yjY/l617fEwXrBRgl1WA6WNiZGbmY5OUkeE1tjCUiEqy0IjOmt574UNz/Nv/vRXX/09vuvE/UGvGZiUBWxcLqZQ8MS51FL+o8Tl7h6nOWJmkt35/tu2uoz1Nu39vOnDq/+Y9R/+vWL/z/+nr9/83xd/7X+H0+FOu6ZHL9rIFNYyMzCxMjKysIP0sTJycHgoNfbkmB85NSXv9f9acbf/XbDnwf8feY//Xbdz//8jpq/937nn6vynk7f/ZKf//9zm8++at0DZVikvPBKRfmEtFTVvIO9jftmPCbN/Pv3qqj/zbc/js/2OnL/5ft+Hc/xWrj/5ftuDU/8nRD/8vS/r1tyHs5jMNPjd/ZUF7FylefRNVQQeX4oB9p9bd+/UrI3H9jtj4PWcmr7v6f9vpJ//7tjz/n7v09f+ShCs/8xz2XJ6/6cXbtum3H6qIuHgD44kfFE+gdKEm4OrjoFzR6BU4dWZQ//2v7ss+/Pdc+v5/zf5v/72XvPsfv+fdv5TFj17Wz/v6q6X40Ss/td45jAzMzLAwVBFwcC+a8PKj+6av//22ffkfveb9t9qCp386+r/+998JNGPr1/8Jh7//D9z+5X/Z8nffiqwPXWVj4uGFJVNQ+souu/si9erf/8HHfv6v6LtxJ9vu+PVCu6svytY/fel75Of/wJPf/yfc+/pfXzkoTJHX2pmFiYMLqp1RnsfctjLo5I34G3//F29881FXPDjSU7V1UrzJ+r2xAWu3RN38+z/0yt//fYd//FbgtXLEklMYZblNrAp9dx7vnPb4FQsTF5eRRGQSECfK8Fva9t7//79m2suP2fq7zmsL+oShp10YcJEsb6/3uPBIlENVC2aum1xdT37k/KU6QgGRXCzCorj0gtSq87n4SXLqGCGLSnMbmkPyLvb8CwAKnFi3",
+          "pixel_sha256": "367cf5997bdc2c8349d99f866888dd5143e4c2df60ef8fe0af9791e0da9341d8"
+        }
+      },
+      "reason": "上游 Unity 立绘互换：4026（科恩）与 4036（科艾）"
+    },
+    {
+      "op": "alias",
+      "path": "pet/15829/body.png",
+      "target": "pet/70/body.png",
+      "expect": {
+        "size": [
+          264,
+          516
+        ],
+        "box16": "eNqNk1lIlFEUx883lmtuKW6UUjRi4pKWmkrlVmoN6qRlaC5BkCLRkA8VZFimECb1kJBG4YtbUj2I2OBWqWg6OYROmulo5jY6bpiaOjP/vm/MlBDywIHLvef3P+eecy/R1qbDI/2kcMq8c4le0jZMV4dMGSKGWx+wJV9xoWWPSu4KZZMuHCzo+P/4vGtUmZNCFYJjJmmzMr9VTJ0FFJFQ9TmiJJsaEwUkSommjBvJlJuZwsu/Gk35DEM7ONaTbxC92OuDPrEDfs2cB1bigdkYLa8e8oVK7gL1dx9oRoKhGQ3FklQfAi+6rb0nQ/oN5T6DI5JgqKZZBkmAOhGYOwdMszUsxGK9Fs5Xe/ehtYiZsTUjD46PCLAUYSlu7XxSuJZbw/KqhDWtlYt/WSgioBkLg6rfGdPNDELcSSQuOtKPuZiNGKVwLT+nsXhhE/vHx89gTmKuifAnEZe/JM+5AxNRG+eTUVoNzUQYe98QqH/4sx6g4XJr+zHgwc6EVh+LqMZIl2xc7BkB1zuMC9j4ICz3HoS03BoVN21w5YQJih+k4GtDsLZ29aAHfnaYgmXFBjvJcn12ceH7c7pastD58SHa22vR2SuHTNYNmUSCmrp6tJXxMfR+z2LxfZ025710aqv529taHooThmZ8/vBoQdqQg6536RiTpWOmOxbq4UBNy+uQ4WBv80T2gfG24t0dKKan3k0hqz6JLkklmmtLMSV1w9JAIuqeOUI9Gsn2PgZVBbafPPkUvpnlNIV+dLfpOW+y563r6pe2AowoZ1DxNBWKNhcsy4+i9YUBJKUW89JX1kp5lR6sdpH3Zg1zA3Iy0SeH65f52QqJr6qx6CSKnmR+a3oTOQxFFJa6nZAQwmTZmZGXvQX5rr/drSz5NHNLnMvrMtQjcxMjHSthkHFqTxkzX5jGq97OX2T1Dxvrkd3mvfhA5t5uQ4b/b+xvshy3UA==",
+        "pixel_sha256": "008232b7ffbafd64d59443a874e41c7fd3d45ff8adcad6093d9e9c8aab9fab93"
+      },
+      "expect_target": {
+        "size": [
+          356,
+          708
+        ],
+        "box16": "eNqdk3tIk2EUxs+3uU0353LT5UxnpSmCFMpShBKFCi01U8sStIuECgnaCsTECkksFdTIiLQQEpwmRa2CvE/FC0GRZub9BibmJU1S2b6njRCWKELPn+c5v/Oec3gP0b+y5JHjxdB9fRYcEtPWYoy+zWbG6WNemh8jF+AqpwTzuKNMcMjTkcmMOynJK1SL+nbZ0gnzeqrdVCQV0eGvn3OAX8eRHkvNJkMkILe4SPeyLq0vOzt2BP11ylVXBwozr81hiKe5Tsi67DfNIg1YCkHzAzLkxvI62t9Fscv93pjq8UX/K+s1NwWFb+zZikfO1bfI0Nd2CUC8kQ/GXKszpgYygO8HMVjJw9ALLqtypWw3J36krZB8N7zPT4+m4YHu5L/8agzYFTUw5YPFJsJEJaG53E6fmWyn9VDywhiGuBt7kIspsCDVZ45lM6BfikZDqRKfnh9ATRbNx/hTvpBPe2gbifjklnPVb0ZXnY7GkqNozWeQm0S1SnsK2o7lW5B9yrm9r4efOKG+6g7mPsZjuYXBmIaw2MxHYYadzk7C9d6MlYk53pq78rHfWgFqi6Pwc24G4yO96Hx/H9M9BShPE2K1kTDZINXHBNsUczkkWmd3CEnV8lS2NFFE+FLmhw+db7G2tgKWNWB0oBsmdeheIifGSr9STzD0KfDopqxXbMV4mvizQfw3ueeZ4RAvqqyruYJvPU0oLb42/6z09vz4UCvmZwcxMdmNAG/HghsR1Kaf8EF/hSXqn8oXZNaMn7WATHUYsSV5tVeFsV15SpxRcSoUEubUkC4BC0Nh0BYEY78TpZp2lJNkM6JyoVxtNmMI9xfWme/BRUqJJamKER6XJMY/YRnkQerHaofR0YfO8NhJiaac9dkVEoow5gjMeWcpxSmlFGEeCw2QFmlSbBaM92ZN/yGZ8aYC3eneVv4fnkc2Vw==",
+        "pixel_sha256": "abd203f874c75b32b35aef60aea9e515e828550c09357b3ccb63113eb2da62a1"
+      },
+      "reason": "15829（雷伊）上游立绘误用幼年形态，复用 70（雷伊）官方立绘"
+    },
+    {
+      "op": "replace",
+      "path": "pet/19/body.png",
+      "file": "files/pet/body/19.png",
+      "expect": {
+        "size": [
+          304,
+          316
+        ],
+        "box16": "eNqFkX8s1HEYx+++ukhZc80d5eeJtMqKaWtLf5hIajlNipBpalF2CjW/mvJjTumXn3XIzxuT3HGFu+785iY6E65CJmPIFVuFrne+trYm9N6eP57neb+ez2fPQ6H8KyNDw4M3ayRjBEFoLe95JqXUurq5RVDWEI1Go8d1dc/7+TknUKkU6p/6Bm1to8ihSbWFlRV7LV5n03od/3tcaRw3XPp33cbl6OXQvlGQ81djyfcKeQlFp8KuPM5RyNS2+3a4EgSV2GnJtPPK4DX6V4qHKf+RPkNXv6395cD4dBd+TL1GQvx5oaS5cup5nxIlrfIZOp3OWosnNDS0Odm5IxJlD9596sfPuXG8H+mFqLcHaU0tYDCZe9biWbttLznlS9A5p8Y0gNlf8/g+P4HBb+MIrBIhhRsm3Kq/2WgldpfVRnt+rnUf+2EqQpo6kahQIqnnAx4MjqJ6qAuFbbWY+6pEQeZJBenX1KRpMhm6THJHZO7v4/JkcmEewppUpGUXICY0EcXCavCKy/Ao7g6yivMwOhyNzPTr/aQ/5KI75/OI/IupMcOUzLeb0e0HOxzRLTOGUFCLMK8bUKlUeKvoReCRIPDLeBivJ5AQ7dFB+k0WOW8PBx/yH0u7Iyga+VzHiYzs47gtkiFa1ABOqQhRQilS6loQz38KcZYJOEFnale6fQTH7b5z+NVO36pWnBU0wbuiYTHql8JP0IjY5nYES9ohbqtQBV/wDF4+w87Gwj4iKqAii5+O/MoClEsEqJNL0fCmEXLFCyzMDEAiK8FhtksyQaUQK93g0Gnv0pSaelwrLIFTeNjsNnPDY3QDPXu7cwE93Eo+7tbJ4ODrX7ra/bMlLWPPJoFbArF6iynrxJ+6th7jQGRR2UL5hBo1H6ewTkvLYCXekGW+PzYz55WZ9V6f5T2mhaVncl5RpxPbPYbMfwMjXl39",
+        "pixel_sha256": "c24061ec4f79e035fe9f5769ebd8f957a802bd8169789d400d06f9829938b3c1"
+      },
+      "reason": "19（利利）上游立绘误用闪光利利，使用 H5 官方战斗立绘替换"
+    },
+    {
+      "op": "replace",
+      "path": "pet/1947/body.png",
+      "file": "files/pet/body/1947.png",
+      "expect": {
+        "size": [
+          584,
+          588
+        ],
+        "box16": "eNpjYIADJgY8gJGBkd9H1nGNEpdMih6/RjUvC48DSJyViVXagF97koOo2RI1XoUMbOYo8ss5ZiiHP61SSf3vqRT411na8bmdjMsDOV6FRjVBzcX6oobbnRR9fxcrx/8xF9PPRNbLyszK36ifey9POfZ/sKbnfzMVvz8y8pY72dh5rZgYmSVA9skp2V531Q/8X+sT/D9TJfIZUIyDhYmFH+hmVhlumRwfaa//FYHR/19t9/+vrGh1UURKZ4KAqEoZzGu8AjK9Zpp6uyenuP/3UnD/bypmtEaEU9hTW0ityEzEeF+ypev/jugooNvNX6vzKbVpCqh1MTGxqMDcqMAjmx0q6f6wNSzi/6rS4P/BCu7P/eW87itzK5SlWHisOT/H8/+p7uD/3lJu//MV4/7J8sjkIPuRk4XDwk/W53+qqdP/LSWu79y1TK/5qjv/B4bNQh9Vky1lXpJTo/VM3/prOv7Pdwv7z8PGYYYSN4wMzKcXOn8s8wx6229W9iFc0fO3vazF/zTViK+pqqH/OJjZ7WzETSbe3hj8/+Q0m0dMjAws6HHkZqq1VlZAMKLA2OHmltiE/0s9bf97yOkc6fSQf5KgbfLHXsJ0j4wwb4yersUSbOlDWdXitJey+v4iLdf/VeYO/6PVbP+XWDjeSdVy+F9tov+/18vyt60CX76afsBzbPpnFTrcflUs8L9a3/W/m7Tbfx9Zv391Jqn/QxVs/n3PYv7/o0b0/5V2i99KOt7nsemfHyN19liC1LdKa6P/OlLWv8zFbT6aK3r/L7HV//+2VfH/73b1/4/rlf9LSmtVY9MfbCHTGetget9d3fmflKDaXl1Bw+cyAhpvLaTsvzTEOf462Wb8Ncra4hont0gCjizCxM4n7qkhYnSNkYFJWIJDaoMUp+wxTSHdfcLCKlXO6rwtgnKGjUB1bPjyGS8rH9h8cQ7J1ZzMXCF87IIJLCwcmgzEAw4QIcMtv5mbhaeWkGIA/Trqew==",
+        "pixel_sha256": "03af9feb9beeb5644db563fe92d09c9e1f9ebe3094bd88b799c319e23c1e50c7"
+      },
+      "reason": "1947（古德奈特）上游立绘资源错误，使用 H5 官方战斗立绘替换"
+    },
+    {
+      "op": "replace",
+      "path": "pet/3692/body.png",
+      "file": "files/pet/body/3692.png",
+      "expect": {
+        "size": [
+          1840,
+          1280
+        ],
+        "box16": "eNpjYMAEjEwsbCCaS1rLAibEyMjAKCnIIMXFzsQlwMsswIAHcMtomTGzsnIoBCQXCKhY+Kgam0WU+wr1tqcqTZ9QJDuTmYmBGZdeVl4hCXHr0Ozu/toN0r7JZapuCXXpBYWHY/yc0v2sRCPEBZkl2FkZOdD1cbIzcpmqctpUJrl1GPiltJzf2/6nbMKK5x2ztjys7Fp8KTYitGhGqe26o9M1boW4CIazsTCyodjLzMBhoStr/+rJ/fdrN+9/8+jYyp8vLsz6v2PNmn8fnxz6uaU3/Up9tPyUDH/RYjFBFnG0EGOUkJFXWzk15dTdi/t/b5zXuHdGd8OLPauX/LfQ0z2VFWR1pzDU6vnEvuY7fqHRRVoamjqMQE0w3UoKiiqTZ87ZOKE568zxhZ7PO8uTvtmYml7aOLP7T3pM5BtZUZF9oV4e/yfUpd9r7Jy8P72gpEZUREQMpl+An18gJKdig5G+wfvi9JizhqpiW3xdXc67efi+dLKxe6KsrFbt4eZ5S0dbt9m/YfoSF9/AMFsbG3uYfitrG4eg8q6VwRkVF+2sbTepKsg9NDEz22fq5LEpOtb/ua6qyvfM/MrNidW9N4MbZyz3ya/vQPY9Lw8Pb0zDlKWOydU7FZXVitVkxM7r6JulmZo6lBupyRwx0tObZ21huca7fva2tNnbTiaV1rZoqmtowfSrqqhqZLdMX2PsFtckJiKVJSMmsUNBRrVGTkKuTFtJ8b2uvORcR3f/upDmVQddcpomOnn5BiLbz8bCoa2tarw6wifpv4Wxy39zfa//Jnax/508ov5b62r/SkjKutZY13zVr3L+8ai82lkC/EIGyPrFJRQ8U/OaDznbxr53coh56mYZ/t/eGqhXW/1/qJP//3DPmF/2bhlbrTxTN/r7xa719wvKYmRkYoLp94/Jrd2w58z9gtLOvXk5LU88zXz/+7qk/I8NSv3vYRHxPyoo55eSuNFdLQXbO9GxWYsu33n5g1dARBw9DcdkVnYmp1et0lO1X2lq4dPnE1SwT0XM6L+/f8FLN6foFzNmr3m/6+iVl03989bjy3+8fEKy9p6RefFJldvlJbWqFRQNsgQERdX0TG1dpRXVdVnZODhhagF9vCWP",
+        "pixel_sha256": "5cdbb637ca9646810fe054e0994e75aaefdd27db764089442f683d2c201020f7"
+      },
+      "reason": "3692（滑皮瓜）上游立绘资源错误，使用 H5 官方战斗立绘替换"
+    }
+  ]
+}
